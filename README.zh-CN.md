@@ -525,11 +525,6 @@ python3 -m pytest -q
 本仓库遵循 NEXFORM ROBOTICS 的共享仓库规范：代理操作规则见 [`.nexform-standards.json`](.nexform-standards.json)，
 提交信息用 Conventional Commits，合并到 `main` 后由 semantic-release 自动发版。
 
-## 许可
-
-Copyright © 2026 NEXFORM ROBOTICS. 以
-[Apache License 2.0](LICENSE) 授权。
-
 ## 联系
 
 - 仓库：[github.com/nexform-tech/litegrip-pybullet](https://github.com/nexform-tech/litegrip-pybullet)
