@@ -33,7 +33,6 @@ gripper at the same time.
 - [Related repositories](#related-repositories)
 - [Documentation](#documentation)
 - [Development](#development)
-- [License](#license)
 - [Contact](#contact)
 
 ## Features
