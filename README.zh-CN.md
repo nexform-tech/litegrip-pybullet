@@ -31,7 +31,6 @@
 - [相关仓库](#相关仓库)
 - [文档](#文档)
 - [开发](#开发)
-- [许可](#许可)
 - [联系](#联系)
 
 ## 功能特性
@@ -524,11 +523,6 @@ python3 -m pytest -q
 
 本仓库遵循 NEXFORM ROBOTICS 的共享仓库规范：代理操作规则见 [`.nexform-standards.json`](.nexform-standards.json)，
 提交信息用 Conventional Commits，合并到 `main` 后由 semantic-release 自动发版。
-
-## 许可
-
-Copyright © 2026 NEXFORM ROBOTICS. 以
-[Apache License 2.0](LICENSE) 授权。
 
 ## 联系
 
